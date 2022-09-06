@@ -23,3 +23,11 @@ For the KU community who want to conduct surveys and polls within the community,
 1. Landing page shows a list of available poll questions:
 
 2. Authenticated user can submit his choice on a poll. In this mock-up the user has not authenticated yet, so there is a "Please Login" link instead of "Submit Vote" button:
+
+## Main Features
+1. An authorized individual can write poll or survey questions with multiple choices and a start and end date (the polling period). These dates are optional; if they are not stated, the poll will stay open forever.
+2. During the polling time, a user may send a response.
+3. A user can come back to a poll page to see and change his or her response during the polling time.
+4. After the poll's end date, no answers or modifications to responses are permitted.
+5. Before to the poll's start date, poll questions are not viewable.
+6. Anyone may see the results of a poll question at any time after it is posted. 
