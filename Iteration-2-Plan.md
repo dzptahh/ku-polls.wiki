@@ -6,3 +6,22 @@ This iteration's goals are to improve the navigation and page layout, add a poll
 2. Send users to the polls index page if they try to visit a poll detail page while voting is allowed and show an error message on the page.
 3. Send users to the polls index page if they access the website's base URL.
 4. Allow visitor to view results without voting.
+5. Admin may change the deadline and poll' choices.
+
+## Milestone
+- Each poll has a deadline time, so users may vote during that time.
+- Without voting, a user can return using the Back to List of Polls links.
+- Admin may change the deadline and polling.
+
+## Acceptance Criteria
+1. `Iteration 2`'s work must be completely merged into the `master` branch.
+2. When the end dates, the poll closes.
+3. Improve the design of the polls.
+4. After the deadline, users cannot vote.
+5. One vote per user is allowed.
+6. Results are available for viewing without voting.
+7. Passing every test.
+8. Using links in the application, users can go between pages.
+
+## Retrospective Summary
+To be added
