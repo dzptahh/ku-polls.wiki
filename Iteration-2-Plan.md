@@ -24,4 +24,10 @@ This iteration's goals are to improve the navigation and page layout, add a poll
 8. Using links in the application, users can go between pages.
 
 ## Retrospective Summary
-To be added
+What went right?
+- Th page can run correctly
+What went wrong?
+- Problems about git command that makes my brach have many errors
+What have I learned?
+- Many commands that I used to misunderstand
+- How to use HTML
