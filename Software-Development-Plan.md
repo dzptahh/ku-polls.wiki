@@ -1,10 +1,4 @@
-> The Software Development Plan (aka Project Plan) describes
->
-> - what you're going to do
-> - how you're going to do it
-> - how long it will take
-> - resources you need
-> - milestones and other ways to measure progress
+> The Software Development Plan (aka Project Plan)
 The application will be implemented in 3 iterations. Each iteration has a duration of 1 week.
 
 ## Timeline
