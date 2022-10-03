@@ -12,10 +12,11 @@ Add user authentication and allow each user only 1 vote per poll.
 - Implement application that user can vote only one times
 
 ## Retrospective Summary
-What went right?
+
+#### What went right?
 - The polls page can go any path.
-What went wrong?
+#### What went wrong?
 - Have many problems about git in previous and I have to fix on this branch.
-What have I learned?
+#### What have I learned?
 - More command and data.
 - How to use HTML to link another page and data.
